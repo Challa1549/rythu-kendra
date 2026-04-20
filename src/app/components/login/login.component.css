@@ -1,0 +1,144 @@
+:host {
+    display: block;
+    min-height: 100vh;
+    background: url('/assets/login.png') no-repeat center;
+    background-size: cover;
+}
+
+.custom-nav {
+    background: #f5f3ef;
+    padding: 10px 20px;
+    border-bottom: 1px solid #e6eae6;
+}
+
+.brand-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2e7d32;
+}
+
+.nav-link {
+    position: relative;
+    color: #2f2f2f;
+    font-weight: 500;
+    margin-right: 12px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #2e7d32;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+.login-card {
+    background: rgba(245, 243, 239, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+    text-align: center;
+    font-weight: 600;
+    color: #2e7d32;
+}
+
+.custom-input {
+    border-radius: 8px;
+    border: 1px solid #dfe5df;
+    padding: 10px;
+    background: #fcfdfc;
+}
+
+.custom-input:focus {
+    border-color: #2e7d32;
+    box-shadow: none;
+}
+
+.button {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-custom {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.btn-custom:hover {
+    background: #1b5e20;
+}
+
+.btn-outline {
+    border: 1px solid #2e7d32;
+    background: transparent;
+    color: #2e7d32;
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+.btn-outline:hover {
+    background: #e8f5e9;
+}
+
+.register {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.register a {
+    color: #2e7d32;
+    cursor: pointer;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+.custom-modal {
+    border-radius: 12px;
+    background: #f5f3ef;
+}
+
+.toggle-pass {
+    border: none;
+    background: transparent;
+    color: #2e7d32;
+    font-size: 0.85rem;
+    align-self: flex-end;
+    margin-top: -8px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.toggle-pass:hover {
+    text-decoration: underline;
+    color: #1b5e20;
+}

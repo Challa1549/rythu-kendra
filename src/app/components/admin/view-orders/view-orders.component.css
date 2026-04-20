@@ -1,0 +1,18 @@
+.order-card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.order-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.order-img {
+    height: 200px;
+    object-fit: contain;
+}
+
+button {
+    border-radius: 8px;
+}

@@ -1,0 +1,26 @@
+<nav class="navbar navbar-expand-md custom-nav">
+    <div class="container-fluid d-flex align-items-center">
+        <div class="d-flex align-items-center">
+            <img src="assets/logo.png" height="50" class="me-2">
+            <span class="brand-text">Rythu Kendra</span>
+        </div>
+        <div class="mx-auto fw-semibold greet-text">
+            Hey {{username}}
+        </div>
+        <ul class="navbar-nav align-items-center">
+            <li class="nav-item">
+                <a routerLink="/admin" routerLinkActive="active" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a routerLink="/admin/products" routerLinkActive="active" class="nav-link">Products</a>
+            </li>
+            <li class="nav-item">
+                <a routerLink="/admin/orders" routerLinkActive="active" class="nav-link">Orders</a>
+            </li>
+            <li class="nav-item">
+                <button class="btn-outline-danger ms-3" (click)="logOutAdmin()">Sign Out</button>
+            </li>
+        </ul>
+    </div>
+</nav>
+<router-outlet></router-outlet>

@@ -1,0 +1,90 @@
+.text{
+    text-align: center;
+    font-weight: bold;
+}
+.welcome-box{
+background:#f5f3ef;
+padding:18px;
+border-radius:10px;
+border:1px solid #e6eae6;
+}
+
+.welcome-box h4{
+margin-bottom:5px;
+font-weight:600;
+color:#2e7d32;
+}
+
+.welcome-box p{
+margin:0;
+color:#555;
+font-size:0.95rem;
+}
+
+.section-title{
+margin-bottom:12px;
+font-weight:600;
+color:#2f2f2f;
+}
+
+.rec-card{
+background:#f8faf8;
+border-radius:12px;
+border:1px solid #eef2ee;
+transition:0.25s;
+}
+
+.rec-card:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 20px rgba(0,0,0,0.08);
+}
+
+.product-img{
+height:150px;
+object-fit:contain;
+}
+
+.rec-card h6{
+font-weight:500;
+margin-bottom:6px;
+}
+
+.price{
+color:#2e7d32;
+font-weight:600;
+}
+
+.explore-btn{
+background:#2e7d32;
+color:white;
+border:none;
+padding:9px 18px;
+border-radius:8px;
+transition:0.25s;
+}
+
+.explore-btn:hover{
+background:#1b5e20;
+}
+
+.quick-card{
+background:#f5f3ef;
+padding:16px;
+border-radius:10px;
+border:1px solid #e6eae6;
+transition:0.2s;
+}
+
+.quick-card:hover{
+background:#eef7ee;
+}
+
+.quick-card h6{
+margin-bottom:5px;
+color:#444;
+}
+
+.quick-card p{
+font-weight:600;
+color:#2e7d32;
+}

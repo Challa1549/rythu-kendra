@@ -1,0 +1,22 @@
+.product-card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-img {
+    height: 200px;
+    object-fit: contain;
+}
+
+.card-body h5 {
+    min-height: 48px;
+}
+
+button {
+    border-radius: 8px;
+}

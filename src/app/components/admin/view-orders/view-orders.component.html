@@ -1,0 +1,30 @@
+<div class="container mt-4">
+    <div class="row g-4">
+
+        <div class="col-md-4" *ngFor="let P of orders">
+            <div class="card h-100 shadow-sm order-card">
+
+                <div class="text-center p-3">
+                    <img [src]="P.image" class="img-fluid order-img">
+                </div>
+
+                <div class="card-body text-center">
+                    <h5 class="fw-semibold mb-2">{{P.name}}</h5>
+                    <p class="mb-1">Price: ₹{{P.price}}</p>
+                    <p class="mb-1">Qty: {{P.qty}}</p>
+                    <p class="mb-1">Address: {{P.address}}</p>
+                    <p class="mb-1">Phone Number : {{P.phone}}</p>
+                    <p class="mb-1">Email: {{P.email}}</p>
+                    <h6 class="mb-1">Ordered by : {{P.username}}</h6>
+                </div>
+
+                <div class="card-footer bg-white border-0 text-center">
+                    <button class="btn btn-outline-success btn-sm me-2">Approve</button>
+                    <button class="btn btn-outline-danger btn-sm">Reject</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,38 @@
+<div class="container mt-4">
+    <div class="chart-box mb-4">
+        <h5 class="section-title">Stock Overview</h5>
+        <canvas id="stockChart"></canvas>
+    </div>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h6>Users</h6>
+                <h3>{{user || 5}}</h3>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h6>Products</h6>
+                <h3>{{productLength}}</h3>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h6>Orders</h6>
+                <h3>{{orderLength}}</h3>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h6>Wishlist</h6>
+                <h3>{{wishLength}}</h3>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h6>Cart</h6>
+                <h3>{{cartLength}}</h3>
+            </div>
+        </div>
+    </div>
+</div>

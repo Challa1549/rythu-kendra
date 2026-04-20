@@ -1,0 +1,56 @@
+.custom-nav {
+    background: #f5f3ef;
+    padding: 14px 30px;
+    border-bottom: 1px solid #e6eae6;
+}
+
+.brand-text {
+    font-weight: 700;
+    color: #2e7d32;
+    font-size: 1.3rem;
+}
+
+.greet-text {
+    color: #555;
+    font-size: 1rem;
+}
+
+.nav-link {
+    position: relative;
+    font-weight: 500;
+    color: #2f2f2f;
+    margin: 0 8px;
+    padding: 6px 4px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #2e7d32;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: #2e7d32;
+}
+
+.btn-outline-danger {
+    border: 1px solid #d84343;
+    background: transparent;
+    color: #d84343;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.btn-outline-danger:hover {
+    background: #fdecea;
+}

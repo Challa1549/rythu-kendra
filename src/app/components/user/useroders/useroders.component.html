@@ -1,0 +1,42 @@
+<div class="container mt-4">
+
+    <div *ngIf="orderItems.length === 0" class="empty-state">
+
+        <div class="empty-wrapper">
+            <img src="assets/empty-orders.png" class="empty-img">
+        </div>
+
+        <h5>No orders yet</h5>
+        <p>Your placed orders will appear here</p>
+
+        <button class="btn-custom" routerLink="/user/products">Start Shopping</button>
+
+    </div>
+
+    <div class="row g-4" *ngIf="orderItems.length > 0">
+        <div class="col-md-6" *ngFor="let P of orderItems">
+            <div class="product-card h-100">
+
+                <div class="img-section">
+                    <img [src]="P.image" class="product-img">
+                </div>
+
+                <div class="card-body text-center">
+                    <h5>{{P.name}}</h5>
+                    <p class="price">₹{{P.price}}</p>
+
+                    <div class="order-details">
+                        <p><b>Qty:</b> {{P.qty}}</p>
+                        <p><b>Address:</b> {{P.address}}</p>
+                        <p><b>Phone:</b> {{P.phone}}</p>
+                        <p><b>Email:</b> {{P.email}}</p>
+                    </div>
+
+                    <span class="status">Order placed</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>

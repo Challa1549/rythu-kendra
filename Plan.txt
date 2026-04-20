@@ -1,0 +1,9 @@
+Inventory management for farmers at national level 
+Admin - managing level at headquarters of each combined villages office (4 villages per HQ)
+      - Each village with number of farmers in it and the land they own and type of it 
+      - Managing the resources the farmers actually need during the irrigation 
+      - renting out the specified number of hardware tools - tractors, special equipment on lease.
+Users - Village HQ for all the farmers in that -> managed by a admin officer for that particular village (knows English and lil bit of knowledge in CS)
+      - Applying for grants from upper level regarding equipment as per need 
+      - Updating records on how many each farmer has taken and rent to be paid etc 
+      - Calculation of required amount of necessities 

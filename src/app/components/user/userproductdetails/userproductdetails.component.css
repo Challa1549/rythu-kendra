@@ -1,0 +1,96 @@
+.product-card {
+    background: #f5f3ef;
+    border-radius: 12px;
+    border: 1px solid #e6eae6;
+    transition: 0.25s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+}
+
+.img-section {
+    position: relative;
+    text-align: center;
+    padding: 15px;
+}
+
+.product-img {
+    height: 220px;
+    object-fit: contain;
+}
+
+.wishlist-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: #ffffff;
+    border: none;
+    border-radius: 50%;
+    padding: 6px 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-btn i {
+    color: #d84343;
+}
+
+.card-body h4 {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #2f2f2f;
+}
+
+.price {
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+.card-footer {
+    border: none;
+    padding-bottom: 15px;
+}
+
+.btn-custom {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.btn-custom:hover {
+    background: #1b5e20;
+}
+
+.btn-outline {
+    border: 1px solid #2e7d32;
+    background: transparent;
+    color: #2e7d32;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.btn-outline:hover {
+    background: #e8f5e9;
+}
+
+.custom-modal {
+    background: #f5f3ef;
+    border-radius: 12px;
+}
+
+.custom-input {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #dfe5df;
+    padding: 9px;
+    background: #fcfdfc;
+}
+
+.custom-input:focus {
+    border-color: #2e7d32;
+    box-shadow: none;
+}

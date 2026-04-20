@@ -1,0 +1,91 @@
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #f5f3ef;
+    border-right: 1px solid #e6eae6;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-area {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-area h6 {
+    margin-top: 8px;
+    color: #444;
+    font-weight: 500;
+}
+
+.nav-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 12px;
+    margin-bottom: 6px;
+    color: #2f2f2f;
+    border-radius: 8px;
+    text-decoration: none;
+    position: relative;
+    transition: 0.25s;
+}
+
+.nav-link:hover {
+    background: #eef7ee;
+}
+
+.nav-link.active {
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-weight: 500;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #2e7d32;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.count {
+    font-size: 0.75rem;
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 2px 7px;
+    border-radius: 10px;
+}
+
+.logout {
+    width: 100%;
+    padding: 9px;
+    border: none;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.logout:hover {
+    background: #dcedc8;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+    background: #fafafa;
+    overflow-y: auto;
+}

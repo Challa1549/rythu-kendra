@@ -1,0 +1,50 @@
+.container h4 {
+    text-align: center;
+    font-weight: 600;
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+form {
+    background: #f5f3ef;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e6eae6;
+}
+
+.form-label {
+    font-size: 0.9rem;
+    color: #444;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #dfe5df;
+    padding: 9px;
+    background: #fcfdfc;
+}
+
+.form-control:focus {
+    border-color: #2e7d32;
+    box-shadow: none;
+}
+
+button {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+button:disabled {
+    background: #a5d6a7;
+    cursor: not-allowed;
+}

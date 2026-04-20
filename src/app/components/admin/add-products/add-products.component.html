@@ -1,0 +1,42 @@
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+
+            <h4 class="mb-3">Add Product</h4>
+
+            <form [formGroup]="productForm" (ngSubmit)="addNow()">
+
+                <div class="mb-3">
+                    <label class="form-label">Product Id</label>
+                    <input type="number" class="form-control" formControlName="id" required="">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Product Name</label>
+                    <input type="text" class="form-control" formControlName="name" required="">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Stock</label>
+                    <input type="number" class="form-control" formControlName="stock" required="">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Price</label>
+                    <input type="number" class="form-control" formControlName="price" required="">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Image URL</label>
+                    <input type="text" class="form-control" formControlName="image" required="">
+                </div>
+
+                <button class="btn btn-primary w-100" [disabled]="!productForm.valid">
+                    Add Product
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</div>

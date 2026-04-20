@@ -1,0 +1,60 @@
+<nav class="navbar navbar-expand-md sticky-top custom-nav">
+    <div class="container-fluid">
+        <div class="navbar-brand d-flex align-items-center">
+            <img src="assets/logo.png" height="45" class="me-2">
+            <span class="brand-text">Rythu Kendra</span>
+        </div>
+        <ul class="navbar-nav align-items-center">
+            <li class="nav-item"><a routerLink="/" class="nav-link">Home</a></li>
+            <li class="nav-item"><a routerLink="/login" class="nav-link">Login</a></li>
+            <li class="nav-item"><a routerLink="/login" class="btn-custom ms-2">Sign Up</a></li>
+        </ul>
+    </div>
+</nav>
+<div class="login-wrapper">
+    <form (ngSubmit)="checkLogin()" ngNativeValidate class="login-card">
+        <h4 class="title">Welcome Back</h4>
+        <input type="text" class="form-control custom-input" [(ngModel)]="username" name="uname" required
+            placeholder="Username">
+        <input type="password" class="form-control custom-input" [(ngModel)]="password" name="pwd" required
+            placeholder="Password" #pwdInput>
+        <button type="button" class="toggle-pass" (click)="passwordToggle()">{{btnText}}</button>
+        <div class="button">
+            <button class="btn-custom" type="submit">Login</button>
+            <button class="btn-outline" type="reset">Reset</button>
+        </div>
+        <p class="register">New here? <a data-bs-toggle="modal" data-bs-target="#register">Create account</a></p>
+    </form>
+</div>
+<div class="modal fade" id="register">
+    <div class="modal-dialog">
+        <div class="modal-content custom-modal">
+            <div class="modal-header">
+                <h5>Create Account</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form (ngSubmit)="checkSignin()" ngNativeValidate>
+                    <input type="text" class="form-control custom-input" [(ngModel)]="name" name="name" required
+                        placeholder="Full Name">
+                    <br>
+                    <input type="text" class="form-control custom-input" [(ngModel)]="username" name="uname" required
+                        placeholder="Username">
+                    <br>
+                    <input type="password" class="form-control custom-input" [(ngModel)]="password" name="pwd" required
+                        placeholder="Password" #pwdInput1>
+                    <button type="button" class="toggle-pass" (click)="passwordToggle1()">{{btnText1}}</button>
+                    <br>
+                    <input type="password" class="form-control custom-input" [(ngModel)]="repPwd" name="reppwd" required
+                        placeholder="Repeat Password" #pwdInput2>
+                    <button type="button" class="toggle-pass" (click)="passwordToggle2()">{{btnText2}}</button>
+                    <br>
+                    <div class="button pt-2">
+                        <button class="btn-custom" type="submit">Register</button>
+                        <button class="btn-outline" type="reset">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

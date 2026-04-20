@@ -1,0 +1,42 @@
+<div class="container mt-4">
+    <div class="mb-4 text">
+        <h4 class="fw-semibold">Welcome {{username}}</h4>
+        <p class="text-muted">Plan your fertilizers smartly for better yield</p>
+    </div>
+    <div class="mb-4">
+        <h5 class="mb-3">Recommended for this season</h5>
+        <div class="row g-3">
+            <div class="col-md-4" *ngFor="let P of products.slice(0,3)">
+                <div class="card rec-card h-100">
+                    <div class="text-center p-3">
+                        <img [src]="P.image" class="img-fluid product-img">
+                    </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-semibold">{{P.name}}</h6>
+                        <p class="text-success mb-0">₹{{P.price}}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mb-4 text-center">
+        <button class="explore-btn" routerLink="/user/products">
+            Explore All Products →
+        </button>
+    </div>
+    <div class="row g-3 text-center">
+        <div class="col-md-6">
+            <div class="quick-card">
+                <h6>My Orders</h6>
+                <p>{{oLength}}</p>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="quick-card">
+                <h6>My Cart</h6>
+                <p>{{clen}}</p>
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,59 @@
+<div class="container mt-4">
+
+    <div *ngIf="cartItems.length === 0" class="empty-state">
+        <img src="assets/empty-cart.png" class="empty-img" style="height: 50%;">
+        <h5>Your cart is empty</h5>
+        <p>Add products to get started</p>
+        <button class="btn-custom" routerLink="/user/products">Explore Products</button>
+    </div>
+
+    <div class="row g-4" *ngIf="cartItems.length > 0">
+        <div class="col-md-4" *ngFor="let P of cartItems">
+            <div class="product-card h-100">
+                <div class="img-section">
+                    <img [src]="P.image" class="product-img">
+                </div>
+                <div class="card-body text-center">
+                    <h5>{{P.name}}</h5>
+                    <p class="price">₹{{P.price}}</p>
+                </div>
+                <div class="card-footer text-center">
+                    <button class="btn-custom me-2" data-bs-toggle="modal" data-bs-target="#orders"
+                        (click)="selectProduct(P)">Buy</button>
+                    <button class="btn-outline-danger" (click)="deleteProduct(P)">Remove</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="modal fade" id="orders">
+    <div class="modal-dialog">
+        <div class="modal-content custom-modal">
+            <div class="modal-header">
+                <h5>Order Details</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" *ngIf="product">
+                <form>
+                    <input class="form-control custom-input" [(ngModel)]="product.id" name="id" disabled>
+                    <input class="form-control custom-input" [(ngModel)]="product.name" name="name" disabled>
+                    <input class="form-control custom-input" [(ngModel)]="product.price" name="price" disabled>
+                    <input class="form-control custom-input" [(ngModel)]="address" name="address" required
+                        placeholder="Shipping address">
+                    <input class="form-control custom-input" [(ngModel)]="phone" name="phone" required
+                        placeholder="Phone number">
+                    <input class="form-control custom-input" [(ngModel)]="quantity" name="quantity" required
+                        placeholder="Quantity">
+                    <input class="form-control custom-input" [(ngModel)]="email" name="email" required
+                        placeholder="Email">
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-custom" (click)="placeOrder()" data-bs-dismiss="modal">Place Order</button>
+                <button class="btn-outline" type="reset">Reset</button>
+            </div>
+        </div>
+    </div>
+</div>

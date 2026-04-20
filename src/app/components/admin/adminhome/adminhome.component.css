@@ -1,0 +1,43 @@
+.chart-box {
+    background: #f5f3ef;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e6eae6;
+}
+
+.section-title {
+    margin-bottom: 12px;
+    font-weight: 600;
+    color: #2f2f2f;
+}
+
+#stockChart {
+    width: 100% !important;
+    height: 320px !important;
+}
+
+.stat-card {
+    background: #f8faf8;
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #eef2ee;
+    text-align: center;
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h6 {
+    margin-bottom: 6px;
+    color: #555;
+    font-weight: 500;
+}
+
+.stat-card h3 {
+    margin: 0;
+    color: #2e7d32;
+    font-weight: 600;
+}
